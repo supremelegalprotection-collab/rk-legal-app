@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1728">
+  <meta name="description" content="R K Ranjan & Associates — Advocates, Solicitors & Legal Consultants. Legal representation, advisory and drafting.">
+  <title>R K Ranjan & Associates | Advocates & Legal Consultants</title>
+  <style>
+    :root{
+      --navy:#0b1728;--navy-2:#12243a;--navy-3:#1b3550;
+      --gold:#c9a968;--gold-light:#e6d2a1;--ink:#172334;
+      --muted:#647184;--paper:#f5f6f8;--white:#fff;
+      --line:rgba(201,169,104,.28);--shadow:0 18px 50px rgba(11,23,40,.12);
+      --radius:22px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    .topline{background:#07111e;color:#d9dfE8;text-align:center;padding:8px 16px;font-size:11px;letter-spacing:.22em;text-transform:uppercase}
+    .site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid #e8ebef}
+    .header-inner{max-width:1180px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:15px;min-width:0}
+    .brand img{width:66px;height:66px;object-fit:contain;display:block}
+    .brand-name{font-family:Georgia,serif;font-size:20px;font-weight:700;letter-spacing:.035em;color:var(--navy);line-height:1.15}
+    .brand-sub{font-size:10px;letter-spacing:.17em;color:#8d784b;text-transform:uppercase;margin-top:5px}
+    .nav{display:flex;align-items:center;gap:23px}
+    .nav a{font-size:13px;font-weight:600;color:#344255;transition:color .2s}
+    .nav a:hover{color:#a27d38}
+    .nav .nav-cta{background:var(--navy);color:#fff;padding:11px 17px;border-radius:999px}
+    .nav .nav-cta:hover{background:#24415e;color:#fff}
+    .menu-toggle{display:none;background:none;border:1px solid #d9dee5;border-radius:10px;padding:9px 12px;color:var(--navy);font-size:20px}
+    .hero{background:linear-gradient(115deg,rgba(7,17,30,.98) 0%,rgba(13,31,52,.96) 58%,rgba(36,53,62,.91) 100%);color:#fff;position:relative;overflow:hidden}
+    .hero:before,.hero:after{content:"";position:absolute;border:1px solid rgba(201,169,104,.18);border-radius:50%;pointer-events:none}
+    .hero:before{width:620px;height:620px;right:-180px;top:-250px}
+    .hero:after{width:460px;height:460px;right:-100px;top:-170px}
+    .hero-inner{max-width:1180px;margin:auto;padding:104px 24px 110px;position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+    .eyebrow{display:flex;align-items:center;gap:13px;color:var(--gold-light);font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}
+    .eyebrow:before{content:"";width:42px;height:1px;background:var(--gold)}
+    h1,h2,h3,p{margin-top:0}
+    .hero h1{font-family:Georgia,serif;font-size:clamp(46px,6.2vw,76px);line-height:1.02;letter-spacing:-.035em;font-weight:500;margin:25px 0}
+    .hero h1 span{color:var(--gold-light);font-style:italic}
+    .hero-copy{max-width:610px;color:#d5dce5;font-size:17px;line-height:1.8}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 22px;border-radius:4px;font-size:13px;font-weight:700;letter-spacing:.035em;border:1px solid transparent;cursor:pointer;transition:.2s}
+    .btn-gold{background:var(--gold);color:#111d2b}
+    .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
+    .btn-outline{border-color:rgba(255,255,255,.38);color:#fff}
+    .btn-outline:hover{border-color:var(--gold);color:var(--gold-light)}
+    .hero-mark{min-height:330px;display:flex;align-items:center;justify-content:center}
+    .hero-mark img{width:min(100%,380px);max-height:390px;object-fit:contain;filter:drop-shadow(0 20px 35px rgba(0,0,0,.35))}
+    .trust-strip{background:#fff;border-bottom:1px solid #e9edf1}
+    .trust-inner{max-width:1180px;margin:auto;padding:21px 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .trust-item{text-align:center;border-right:1px solid #e7e9ed;color:#465367;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+    .trust-item:last-child{border:0}
+    .trust-item strong{display:block;color:var(--navy);font-family:Georgia,serif;font-size:17px;letter-spacing:0;text-transform:none;font-weight:600}
+    .section{max-width:1180px;margin:auto;padding:88px 24px}
+    .section-head{max-width:700px;margin-bottom:38px}
+    .kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9a7b3f;font-weight:800;margin-bottom:12px}
+    .section h2{font-family:Georgia,serif;color:var(--navy);font-size:clamp(32px,4vw,46px);line-height:1.13;font-weight:500;margin-bottom:15px}
+    .section-intro{color:var(--muted);font-size:16px;line-height:1.8}
+    .practice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .practice-card{background:#fff;border:1px solid #e8ebef;border-radius:14px;padding:27px 24px;min-height:205px;box-shadow:0 7px 24px rgba(20,35,52,.035);transition:transform .2s,box-shadow .2s}
+    .practice-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+    .practice-icon{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:#9a7b3f;font-family:Georgia,serif;font-size:21px;margin-bottom:19px}
+    .practice-card h3{font-family:Georgia,serif;color:var(--navy);font-size:20px;font-weight:600;margin-bottom:8px}
+    .practice-card p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+    .about-band{background:#eaeef2}
+    .about-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px;align-items:center}
+    .about-panel{background:var(--navy);color:#fff;border-radius:18px;padding:38px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow)}
+    .about-panel .monogram{font-family:Georgia,serif;font-size:76px;color:var(--gold);line-height:1}
+    .about-panel p{color:#d6dee7;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:24px 0 0}
+    .about-copy p{color:#596779;line-height:1.9}
+    .principles{display:grid;grid-template-columns:repeat(2,1fr);gap:15px;margin-top:25px}
+    .principle{border-left:2px solid var(--gold);padding:4px 0 4px 14px}
+    .principle strong{display:block;color:var(--navy);font-family:Georgia,serif;font-size:17px}
+    .principle span{font-size:12px;color:var(--muted)}
+    .consult-section{background:var(--navy);color:#fff}
+    .consult-layout{max-width:1180px;margin:auto;padding:82px 24px;display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+    .consult-section h2{font-family:Georgia,serif;font-weight:500;font-size:clamp(32px,4vw,46px);line-height:1.15;color:#fff}
+    .consult-section .section-intro{color:#c5ced9}
+    .contact-note{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;margin-top:28px;color:#d0d8e2;font-size:13px}
+    .form-card{background:#fff;color:var(--ink);border-radius:16px;padding:30px;box-shadow:0 20px 55px rgba(0,0,0,.2)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}
+    .field{margin-bottom:14px}
+    .field.full{grid-column:1/-1}
+    label{display:block;font-size:12px;font-weight:700;color:#354357;margin-bottom:6px}
+    input,select,textarea{width:100%;border:1px solid #dce1e7;border-radius:7px;padding:12px 13px;color:#1d2b3c;background:#fff;outline:none;font-size:13px}
+    input:focus,select:focus,textarea:focus{border-color:#b99b61;box-shadow:0 0 0 3px rgba(201,169,104,.14)}
+    textarea{resize:vertical;min-height:105px}
+    .form-card .btn{width:100%;border:0}
+    .small-print{font-size:11px;color:#7a8796;line-height:1.6;margin:13px 0 0}
+    .portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .portal-card{background:#fff;border:1px solid #e6eaf0;border-radius:14px;padding:27px}
+    .portal-card h3{font-family:Georgia,serif;color:var(--navy);font-size:21px}
+    .portal-card p{font-size:13px;color:var(--muted);line-height:1.7}
+    .tag{display:inline-block;background:#f4efe4;color:#82652f;border-radius:30px;padding:5px 10px;font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:15px}
+    .disclaimer{background:#fff;border-top:1px solid #e7ebef}
+    .disclaimer-inner{max-width:1180px;margin:auto;padding:28px 24px;color:#707d8d;font-size:11px;line-height:1.7}
+    footer{background:#07111e;color:#d8e0e9}
+    .footer-inner{max-width:1180px;margin:auto;padding:38px 24px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .footer-title{font-family:Georgia,serif;color:#fff;font-size:20px}
+    .footer-sub{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold-light);margin-top:5px}
+    .footer-copy{text-align:right;font-size:11px;color:#aeb9c7;line-height:1.8}
+    @media(max-width:850px){
+      .nav{gap:13px}.nav a{font-size:12px}
+      .hero-inner{grid-template-columns:1fr .65fr;gap:20px;padding-top:80px}
+      .hero-mark img{width:100%}
+      .practice-grid{grid-template-columns:repeat(2,1fr)}
+      .about-layout{gap:35px}
+      .consult-layout{gap:30px}
+    }
+    @media(max-width:680px){
+      .topline{font-size:9px;letter-spacing:.13em}
+      .header-inner{padding:10px 17px}
+      .brand{gap:10px}.brand img{width:52px;height:52px}
+      .brand-name{font-size:16px}.brand-sub{font-size:8px;letter-spacing:.1em}
+      .menu-toggle{display:block}
+      .nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:12px 20px 20px;box-shadow:0 15px 25px rgba(0,0,0,.1);flex-direction:column;align-items:stretch;gap:0}
+      .nav.open{display:flex}
+      .nav a{padding:12px 4px;border-bottom:1px solid #edf0f3;font-size:14px}
+      .nav .nav-cta{text-align:center;margin-top:12px;border:0}
+      .hero-inner{grid-template-columns:1fr;padding:68px 22px 72px;gap:24px}
+      .hero h1{font-size:clamp(43px,13vw,62px);margin:20px 0}
+      .hero-copy{font-size:15px}
+      .hero-mark{min-height:0;justify-content:flex-start}
+      .hero-mark img{width:145px;max-height:150px;opacity:.95}
+      .trust-inner{grid-template-columns:1fr;padding:14px 22px;gap:10px}
+      .trust-item{border-right:0;border-bottom:1px solid #e7e9ed;padding:8px}
+      .trust-item:last-child{border:0}
+      .section{padding:65px 20px}
+      .practice-grid{grid-template-columns:1fr}
+      .practice-card{min-height:0;padding:23px}
+      .about-layout,.consult-layout{grid-template-columns:1fr}
+      .about-panel{min-height:220px;padding:28px}
+      .about-panel .monogram{font-size:60px}
+      .principles{grid-template-columns:1fr 1fr}
+      .consult-layout{padding:65px 20px}
+      .form-card{padding:22px}
+      .portal-grid{grid-template-columns:1fr}
+      .footer-inner{align-items:flex-start;flex-direction:column;padding:30px 20px}
+      .footer-copy{text-align:left}
+    }
+    @media(max-width:390px){.brand-name{font-size:14px}.brand-sub{font-size:7px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+  </style>
+</head>
+<body>
+  <div class="topline">Legal Representation · Advisory · Drafting · New Delhi, India</div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="R K Ranjan and Associates home">
+        <img src="rk-logo.png.png" alt="R K Ranjan and Associates logo">
+        <span>
+          <span class="brand-name">R K RANJAN &amp; ASSOCIATES</span>
+          <span class="brand-sub">Advocates · Solicitors · Legal Consultants</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">Our Firm</a>
+        <a href="#practice">Practice Areas</a>
+        <a href="#portal">Client Services</a>
+        <a class="nav-cta" href="#consultation">Request Consultation ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div>
+          <div class="eyebrow">Advocate · India</div>
+          <h1>Clarity in law.<br><span>Strength in advocacy.</span></h1>
+          <p class="hero-copy">A considered approach to legal representation, dispute resolution and practical legal advice. We focus on clear communication, careful preparation and principled advocacy.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#consultation">Discuss a Legal Matter <span>↗</span></a>
+            <a class="btn btn-outline" href="#practice">Explore Practice Areas</a>
+          </div>
+        </div>
+        <div class="hero-mark">
+          <img src="rk-logo.png.png" alt="R K Ranjan and Associates emblem">
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="trust-inner">
+        <div class="trust-item"><strong>Careful Preparation</strong>Research-led legal work</div>
+        <div class="trust-item"><strong>Clear Communication</strong>Practical and focused advice</div>
+        <div class="trust-item"><strong>Professional Integrity</strong>Client-centred approach</div>
+      </div>
+    </div>
+
+    <section class="section" id="practice">
+      <div class="section-head">
+        <div class="kicker">Areas of Practice</div>
+        <h2>Legal support across key areas of practice.</h2>
+        <p class="section-intro">Explore the areas in which the firm may provide legal representation, advisory and drafting support, subject to case assessment and professional engagement.</p>
+      </div>
+      <div class="practice-grid">
+        <article class="practice-card"><div class="practice-icon">§</div><h3>GST &amp; Indirect Tax</h3><p>Advisory, notices, adjudication, appeals and related indirect tax disputes.</p></article>
+        <article class="practice-card"><div class="practice-icon">⚖</div><h3>Customs Law</h3><p>Customs classification, valuation, proceedings, appeals and allied matters.</p></article>
+        <article class="practice-card"><div class="practice-icon">◇</div><h3>Commercial Litigation</h3><p>Commercial disputes, contractual claims and business-related proceedings.</p></article>
+        <article class="practice-card"><div class="practice-icon">▤</div><h3>Writ Petitions</h3><p>Constitutional remedies and writ proceedings before competent courts.</p></article>
+        <article class="practice-card"><div class="practice-icon">⌂</div><h3>Civil Litigation</h3><p>Civil disputes, pleadings, applications and court-related representation.</p></article>
+        <article class="practice-card"><div class="practice-icon">✎</div><h3>Legal Advisory &amp; Drafting</h3><p>Legal opinions, notices, agreements, pleadings and structured documentation.</p></article>
+      </div>
+    </section>
+
+    <div class="about-band" id="about">
+      <section class="section">
+        <div class="about-layout">
+          <div class="about-panel">
+            <div class="monogram">RK.</div>
+            <div>
+              <div class="kicker">Our Commitment</div>
+              <p>Advocacy with preparation, precision and integrity.</p>
+            </div>
+          </div>
+          <div class="about-copy">
+            <div class="kicker">About the Firm</div>
+            <h2>Focused legal work. Thoughtful representation.</h2>
+            <p>R K Ranjan &amp; Associates is a legal practice platform for information about the firm’s areas of work and consultation process. Our approach is grounded in careful legal research, clear advice and professional responsibility.</p>
+            <p>Every matter is distinct. The appropriate course of action depends on the facts, documents, applicable law and procedural stage of the case.</p>
+            <div class="principles">
+              <div class="principle"><strong>Research-led</strong><span>Attention to law and facts</span></div>
+              <div class="principle"><strong>Transparent</strong><span>Clear communication</span></div>
+              <div class="principle"><strong>Practical</strong><span>Focused legal strategy</span></div>
+              <div class="principle"><strong>Responsible</strong><span>Professional standards</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="consult-section" id="consultation">
+      <div class="consult-layout">
+        <div>
+          <div class="kicker">Start a Conversation</div>
+          <h2>Tell us briefly how we may assist.</h2>
+          <p class="section-intro">Use the enquiry form to outline the general nature of your legal requirement. Please do not submit confidential documents or sensitive case details through this demonstration form.</p>
+          <div class="contact-note">Submitting this form on the current static website will not transmit or store your information. A secure enquiry facility can be connected after the appropriate backend and privacy safeguards are configured.</div>
+        </div>
+        <div class="form-card">
+          <form id="enquiryForm">
+            <div class="form-grid">
+              <div class="field"><label for="fullName">Full Name</label><input id="fullName" name="fullName" autocomplete="name" required placeholder="Your name"></div>
+              <div class="field"><label for="phone">Contact Number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your phone number"></div>
+              <div class="field full"><label for="email">Email Address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com"></div>
+              <div class="field full"><label for="area">Area of Legal Matter</label><select id="area" name="area"><option value="">Select an area</option><option>GST &amp; Indirect Tax</option><option>Customs Law</option><option>Commercial Litigation</option><option>Writ Petition</option><option>Civil Litigation</option><option>Legal Advisory &amp; Drafting</option><option>Other</option></select></div>
+              <div class="field full"><label for="message">Brief Enquiry</label><textarea id="message" name="message" placeholder="Briefly describe the general nature of your enquiry. Do not include confidential information."></textarea></div>
+              <div class="field full"><button class="btn btn-gold" type="submit">Submit Enquiry <span>↗</span></button></div>
+            </div>
+            <p class="small-print">This is currently a front-end demonstration only. No data is sent, stored or monitored. An advocate-client relationship is not created merely by visiting this website or submitting an enquiry.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portal">
+      <div class="section-head">
+        <div class="kicker">Client Services</div>
+        <h2>Organised services, with confidentiality at the centre.</h2>
+        <p class="section-intro">The following areas indicate planned digital facilities. They are not active client systems at present.</p>
+      </div>
+      <div class="portal-grid">
+        <article class="portal-card">
+          <span class="tag">Planned Facility</span>
+          <h3>Client Portal</h3>
+          <p>A secure client login and communication facility may be introduced after authentication, access controls and data-protection safeguards are implemented.</p>
+        </article>
+        <article class="portal-card">
+          <span class="tag">Internal Use · Planned</span>
+          <h3>Case Management Desk</h3>
+          <p>A private workspace for authorised personnel to manage case references, hearing diaries and documents. This preview does not store or display case records.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="disclaimer">
+    <div class="disclaimer-inner">
+      <strong>Website Disclaimer:</strong> The information on this website is for general informational purposes only and does not constitute legal advice, solicitation or an assurance of outcome. Viewing this website or communicating through it does not create an advocate-client relationship. Any engagement is subject to conflict checks, discussion of the matter and formal acceptance. Please do not send confidential or privileged material through an unsecured channel.
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="footer-title">R K RANJAN &amp; ASSOCIATES</div>
+        <div class="footer-sub">Advocates · Solicitors · Legal Consultants</div>
+      </div>
+      <div class="footer-copy">New Delhi, India<br>© <span id="year">2026</span> R K Ranjan &amp; Associates. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const siteNav = document.getElementById('siteNav');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = siteNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.textContent = isOpen ? '×' : '☰';
+    });
+    siteNav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      siteNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit', event => {
+      event.preventDefault();
+      alert('Thank you. This website enquiry form is currently a demonstration and has not sent or stored your information. Please contact the firm through an independently verified channel.');
+    });
+  </script>
+</body>
+</html>
