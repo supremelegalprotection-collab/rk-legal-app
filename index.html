@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10243b">
+<title>R K Ranjan & Associates</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f6f9;color:#17283b}
+header{background:#10243b;color:white;padding:25px 18px;text-align:center}
+.logo{font-size:12px;letter-spacing:3px;color:#d8bd83}
+h1{font-family:Georgia,serif;font-size:25px;margin:12px 0}
+header p{font-size:12px;color:#d8bd83;letter-spacing:1px}
+nav{display:flex;overflow-x:auto;background:#19334e;padding:12px 5px;gap:8px}
+nav button{background:transparent;color:white;border:1px solid #718197;padding:10px 13px;border-radius:20px;white-space:nowrap}
+nav button:hover{background:#b99b61;color:#10243b}
+main{max-width:850px;margin:auto;padding:18px}
+.hero{background:#10243b;color:white;padding:28px 20px;border-radius:12px;margin-bottom:18px}
+.hero h2{font-family:Georgia,serif;font-size:27px}
+.hero p{line-height:1.6;color:#e0e5eb}
+.gold{color:#d8bd83}
+.section{background:white;border-radius:12px;padding:20px;margin:15px 0;box-shadow:0 2px 9px #0000000b}
+.section h2{font-family:Georgia,serif;color:#17324e}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.tile{background:#f1f4f7;padding:17px;border-radius:9px;border-left:3px solid #b99b61}
+.tile h3{font-size:15px;margin:5px 0}
+.tile p{font-size:12px;line-height:1.5;color:#536273}
+input,textarea,select{width:100%;padding:12px;margin:7px 0 13px;border:1px solid #ccd3dc;border-radius:7px;font-size:14px}
+label{font-size:13px;font-weight:bold}
+.action{background:#173653;color:white;border:0;padding:12px 18px;border-radius:7px;width:100%;font-weight:bold}
+.action:active{background:#b99b61}
+.page{display:none}
+.page.active{display:block}
+.note{font-size:12px;color:#647386;line-height:1.5}
+footer{background:#10243b;color:white;text-align:center;padding:24px;font-size:12px;line-height:1.8}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">ADVOCATES • SOLICITORS</div>
+<h1>R K RANJAN & ASSOCIATES</h1>
+<p>LEGAL CONSULTANTS</p>
+</header>
+
+<nav>
+<button onclick="showPage('home')">Home</button>
+<button onclick="showPage('about')">About Us</button>
+<button onclick="showPage('services')">Practice Areas</button>
+<button onclick="showPage('consult')">Consultation</button>
+<button onclick="showPage('client')">Client Portal</button>
+<button onclick="showPage('case')">Case Desk</button>
+</nav>
+
+<main>
+
+<div id="home" class="page active">
+<div class="hero">
+<div class="gold">WELCOME TO OUR LEGAL PLATFORM</div>
+<h2>Committed to Legal Excellence</h2>
+<p>A professional legal platform for legal information, consultation requests and organised legal practice management.</p>
+<button class="action" onclick="showPage('consult')">Request Consultation</button>
+</div>
+<div class="section">
+<h2>Our Professional Services</h2>
+<div class="grid">
+<div class="tile"><h3>⚖ Litigation</h3><p>Legal representation and litigation services.</p></div>
+<div class="tile"><h3>▤ Corporate Law</h3><p>Commercial and corporate legal matters.</p></div>
+<div class="tile"><h3>§ Civil Law</h3><p>Civil disputes and legal advisory.</p></div>
+<div class="tile"><h3>◈ Legal Advisory</h3><p>Legal consultation and documentation.</p></div>
+</div>
+</div>
+</div>
+
+<div id="about" class="page">
+<div class="section">
+<h2>About Our Firm</h2>
+<p>R K Ranjan & Associates is a proposed professional legal platform providing information about legal practice areas, consultation and client services.</p>
+<p class="note">Professional profile and verified advocate details will be added after review.</p>
+</div>
+</div>
+
+<div id="services" class="page">
+<div class="section">
+<h2>Practice Areas</h2>
+<div class="grid">
+<div class="tile"><h3>Commercial Law</h3><p>Commercial disputes and business matters.</p></div>
+<div class="tile"><h3>Constitutional Law</h3><p>Constitutional remedies and writ matters.</p></div>
+<div class="tile"><h3>Taxation Law</h3><p>Tax disputes and appellate matters.</p></div>
+<div class="tile"><h3>Civil Litigation</h3><p>Civil proceedings and disputes.</p></div>
+<div class="tile"><h3>Contract Law</h3><p>Contracts and legal documentation.</p></div>
+<div class="tile"><h3>Legal Advisory</h3><p>Legal research and consultation.</p></div>
+</div>
+</div>
+</div>
+
+<div id="consult" class="page">
+<div class="section">
+<h2>Consultation Request</h2>
+<p class="note">This is a demonstration form. It does not submit or store information yet.</p>
+<form onsubmit="event.preventDefault();alert('Demo only. Online booking will be enabled after secure setup.')">
+<label>Full Name</label>
+<input required placeholder="Enter your name">
+<label>Email Address</label>
+<input type="email" placeholder="Enter email">
+<label>Contact Number</label>
+<input type="tel" placeholder="Enter phone number">
+<label>Area of Legal Matter</label>
+<select><option>Select Practice Area</option><option>Commercial</option><option>Civil</option><option>Constitutional</option><option>Taxation</option><option>Other</option></select>
+<label>Brief Description</label>
+<textarea rows="4" placeholder="Briefly describe your requirement"></textarea>
+<button class="action">Submit Demo Request</button>
+</form>
+</div>
+</div>
+
+<div id="client" class="page">
+<div class="section">
+<h2>Client Portal</h2>
+<p>Secure client login facility will be developed in the next phase.</p>
+<label>Email</label>
+<input type="email" placeholder="Client email">
+<label>Password</label>
+<input type="password" placeholder="Password">
+<button class="action" onclick="alert('Secure login is not enabled in this demo.')">Login</button>
+<p class="note">No real client data should be entered in this demonstration.</p>
+</div>
+</div>
+
+<div id="case" class="page">
+<div class="section">
+<h2>Case Management Desk</h2>
+<p>Private case management dashboard for authorised firm members.</p>
+<div class="grid">
+<div class="tile"><h3>Case Records</h3><p>Case information and court details.</p></div>
+<div class="tile"><h3>Hearing Diary</h3><p>Upcoming hearing dates and reminders.</p></div>
+<div class="tile"><h3>Documents</h3><p>Secure document management.</p></div>
+<div class="tile"><h3>Client Records</h3><p>Authorised client information.</p></div>
+</div>
+<p class="note">These features are visual previews only. Secure access and database are not connected yet.</p>
+</div>
+</div>
+
+</main>
+
+<footer>
+<div class="gold">R K RANJAN & ASSOCIATES</div>
+Advocates, Solicitors & Legal Consultants<br>
+Professional Legal Platform<br>
+© 2026 All Rights Reserved
+</footer>
+
+<script>
+function showPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
